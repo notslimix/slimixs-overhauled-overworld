@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  📦 <a href="link-to-your-modpack">Download on Modrinth</a>
+  📦 <a href="https://modrinth.com/modpack/slimixs-overhauled-overworld>Download on Modrinth</a>
 </p>
 
 ## 🐛 Reporting a bug
